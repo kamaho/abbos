@@ -1,0 +1,602 @@
+[
+  {
+    "id": "netflix",
+    "name": "Netflix",
+    "category": "streaming",
+    "default_price": 119,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#E50914",
+    "manage_url": "https://www.netflix.com/account"
+  },
+  {
+    "id": "hbo-max",
+    "name": "HBO Max",
+    "category": "streaming",
+    "default_price": 119,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#5822B4",
+    "manage_url": "https://www.hbomax.com/account"
+  },
+  {
+    "id": "disney-plus",
+    "name": "Disney+",
+    "category": "streaming",
+    "default_price": 119,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#113CCF",
+    "manage_url": "https://www.disneyplus.com/account"
+  },
+  {
+    "id": "viaplay",
+    "name": "Viaplay",
+    "category": "streaming",
+    "default_price": 149,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#F0283C",
+    "manage_url": "https://viaplay.no/account"
+  },
+  {
+    "id": "tv2-play",
+    "name": "TV2 Play",
+    "category": "streaming",
+    "default_price": 149,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#D2001E",
+    "manage_url": "https://play.tv2.no/account"
+  },
+  {
+    "id": "nrk",
+    "name": "NRK",
+    "category": "streaming",
+    "default_price": 0,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#1A1A1A",
+    "manage_url": "https://www.nrk.no"
+  },
+  {
+    "id": "amazon-prime-video",
+    "name": "Amazon Prime Video",
+    "category": "streaming",
+    "default_price": 69,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#00A8E1",
+    "manage_url": "https://www.amazon.com/gp/video/settings"
+  },
+  {
+    "id": "apple-tv-plus",
+    "name": "Apple TV+",
+    "category": "streaming",
+    "default_price": 99,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#555555",
+    "manage_url": "https://tv.apple.com/account"
+  },
+  {
+    "id": "paramount-plus",
+    "name": "Paramount+",
+    "category": "streaming",
+    "default_price": 79,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#0068EF",
+    "manage_url": "https://www.paramountplus.com/account"
+  },
+  {
+    "id": "youtube-premium",
+    "name": "YouTube Premium",
+    "category": "streaming",
+    "default_price": 129,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#FF0000",
+    "manage_url": "https://www.youtube.com/paid_memberships"
+  },
+  {
+    "id": "discovery-plus",
+    "name": "Discovery+",
+    "category": "streaming",
+    "default_price": 79,
+    "default_cadence": "monthly",
+    "icon_name": "play.tv",
+    "color_hex": "#0033A0",
+    "manage_url": "https://www.discoveryplus.com/account"
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "category": "music",
+    "default_price": 119,
+    "default_cadence": "monthly",
+    "icon_name": "music.note",
+    "color_hex": "#1DB954",
+    "manage_url": "https://www.spotify.com/account"
+  },
+  {
+    "id": "tidal",
+    "name": "Tidal",
+    "category": "music",
+    "default_price": 99,
+    "default_cadence": "monthly",
+    "icon_name": "music.note",
+    "color_hex": "#000000",
+    "manage_url": "https://account.tidal.com"
+  },
+  {
+    "id": "apple-music",
+    "name": "Apple Music",
+    "category": "music",
+    "default_price": 109,
+    "default_cadence": "monthly",
+    "icon_name": "music.note",
+    "color_hex": "#FA2D48",
+    "manage_url": "https://music.apple.com/account"
+  },
+  {
+    "id": "youtube-music",
+    "name": "YouTube Music",
+    "category": "music",
+    "default_price": 109,
+    "default_cadence": "monthly",
+    "icon_name": "music.note",
+    "color_hex": "#FF0000",
+    "manage_url": "https://music.youtube.com"
+  },
+  {
+    "id": "xbox-game-pass",
+    "name": "Xbox Game Pass",
+    "category": "gaming",
+    "default_price": 119,
+    "default_cadence": "monthly",
+    "icon_name": "gamecontroller",
+    "color_hex": "#107C10",
+    "manage_url": "https://www.xbox.com/account"
+  },
+  {
+    "id": "playstation-plus",
+    "name": "PlayStation Plus",
+    "category": "gaming",
+    "default_price": 99,
+    "default_cadence": "monthly",
+    "icon_name": "gamecontroller",
+    "color_hex": "#003087",
+    "manage_url": "https://store.playstation.com/account"
+  },
+  {
+    "id": "nintendo-switch-online",
+    "name": "Nintendo Switch Online",
+    "category": "gaming",
+    "default_price": 249,
+    "default_cadence": "yearly",
+    "icon_name": "gamecontroller",
+    "color_hex": "#E60012",
+    "manage_url": "https://accounts.nintendo.com"
+  },
+  {
+    "id": "ea-play",
+    "name": "EA Play",
+    "category": "gaming",
+    "default_price": 49,
+    "default_cadence": "monthly",
+    "icon_name": "gamecontroller",
+    "color_hex": "#000000",
+    "manage_url": "https://www.ea.com/account"
+  },
+  {
+    "id": "sats",
+    "name": "SATS",
+    "category": "fitness",
+    "default_price": 599,
+    "default_cadence": "monthly",
+    "icon_name": "figure.run",
+    "color_hex": "#FF6B00",
+    "manage_url": "https://www.sats.no/min-side"
+  },
+  {
+    "id": "evo-fitness",
+    "name": "EVO Fitness",
+    "category": "fitness",
+    "default_price": 399,
+    "default_cadence": "monthly",
+    "icon_name": "figure.run",
+    "color_hex": "#00C853",
+    "manage_url": "https://www.evofitness.no"
+  },
+  {
+    "id": "strava",
+    "name": "Strava",
+    "category": "fitness",
+    "default_price": 99,
+    "default_cadence": "monthly",
+    "icon_name": "figure.run",
+    "color_hex": "#FC4C02",
+    "manage_url": "https://www.strava.com/account"
+  },
+  {
+    "id": "peloton",
+    "name": "Peloton",
+    "category": "fitness",
+    "default_price": 139,
+    "default_cadence": "monthly",
+    "icon_name": "figure.run",
+    "color_hex": "#000000",
+    "manage_url": "https://www.onepeloton.com/account"
+  },
+  {
+    "id": "vg-plus",
+    "name": "VG+",
+    "category": "news",
+    "default_price": 99,
+    "default_cadence": "monthly",
+    "icon_name": "newspaper",
+    "color_hex": "#D32F2F",
+    "manage_url": "https://www.vg.no/minside"
+  },
+  {
+    "id": "aftenposten",
+    "name": "Aftenposten",
+    "category": "news",
+    "default_price": 399,
+    "default_cadence": "monthly",
+    "icon_name": "newspaper",
+    "color_hex": "#003B73",
+    "manage_url": "https://www.aftenposten.no/minside"
+  },
+  {
+    "id": "bergens-tidende",
+    "name": "Bergens Tidende",
+    "category": "news",
+    "default_price": 349,
+    "default_cadence": "monthly",
+    "icon_name": "newspaper",
+    "color_hex": "#00457C",
+    "manage_url": "https://www.bt.no/minside"
+  },
+  {
+    "id": "dagbladet-pluss",
+    "name": "Dagbladet Pluss",
+    "category": "news",
+    "default_price": 99,
+    "default_cadence": "monthly",
+    "icon_name": "newspaper",
+    "color_hex": "#C30000",
+    "manage_url": "https://www.dagbladet.no/minside"
+  },
+  {
+    "id": "dn",
+    "name": "Dagens Naeringsliv",
+    "category": "news",
+    "default_price": 499,
+    "default_cadence": "monthly",
+    "icon_name": "newspaper",
+    "color_hex": "#E8927C",
+    "manage_url": "https://www.dn.no/minside"
+  },
+  {
+    "id": "the-economist",
+    "name": "The Economist",
+    "category": "news",
+    "default_price": 179,
+    "default_cadence": "monthly",
+    "icon_name": "newspaper",
+    "color_hex": "#E3120B",
+    "manage_url": "https://www.economist.com/account"
+  },
+  {
+    "id": "nyt",
+    "name": "New York Times",
+    "category": "news",
+    "default_price": 49,
+    "default_cadence": "monthly",
+    "icon_name": "newspaper",
+    "color_hex": "#000000",
+    "manage_url": "https://www.nytimes.com/account"
+  },
+  {
+    "id": "microsoft-365",
+    "name": "Microsoft 365",
+    "category": "software",
+    "default_price": 99,
+    "default_cadence": "monthly",
+    "icon_name": "app.badge",
+    "color_hex": "#0078D4",
+    "manage_url": "https://account.microsoft.com/services"
+  },
+  {
+    "id": "adobe-cc",
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "default_price": 599,
+    "default_cadence": "monthly",
+    "icon_name": "app.badge",
+    "color_hex": "#FF0000",
+    "manage_url": "https://account.adobe.com"
+  },
+  {
+    "id": "icloud-plus",
+    "name": "iCloud+",
+    "category": "cloud",
+    "default_price": 12,
+    "default_cadence": "monthly",
+    "icon_name": "cloud",
+    "color_hex": "#3693F3",
+    "manage_url": "https://appleid.apple.com"
+  },
+  {
+    "id": "google-one",
+    "name": "Google One",
+    "category": "cloud",
+    "default_price": 20,
+    "default_cadence": "monthly",
+    "icon_name": "cloud",
+    "color_hex": "#4285F4",
+    "manage_url": "https://one.google.com/settings"
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "category": "cloud",
+    "default_price": 120,
+    "default_cadence": "monthly",
+    "icon_name": "cloud",
+    "color_hex": "#0061FF",
+    "manage_url": "https://www.dropbox.com/account"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "software",
+    "default_price": 100,
+    "default_cadence": "monthly",
+    "icon_name": "app.badge",
+    "color_hex": "#000000",
+    "manage_url": "https://www.notion.so/account"
+  },
+  {
+    "id": "chatgpt-plus",
+    "name": "ChatGPT Plus",
+    "category": "software",
+    "default_price": 200,
+    "default_cadence": "monthly",
+    "icon_name": "app.badge",
+    "color_hex": "#10A37F",
+    "manage_url": "https://chat.openai.com/account"
+  },
+  {
+    "id": "claude-pro",
+    "name": "Claude Pro",
+    "category": "software",
+    "default_price": 200,
+    "default_cadence": "monthly",
+    "icon_name": "app.badge",
+    "color_hex": "#D97757",
+    "manage_url": "https://claude.ai/settings"
+  },
+  {
+    "id": "telia",
+    "name": "Telia",
+    "category": "telecom",
+    "default_price": 449,
+    "default_cadence": "monthly",
+    "icon_name": "antenna.radiowaves.left.and.right",
+    "color_hex": "#990AE3",
+    "manage_url": "https://www.telia.no/minside"
+  },
+  {
+    "id": "telenor",
+    "name": "Telenor",
+    "category": "telecom",
+    "default_price": 449,
+    "default_cadence": "monthly",
+    "icon_name": "antenna.radiowaves.left.and.right",
+    "color_hex": "#0070BA",
+    "manage_url": "https://www.telenor.no/minside"
+  },
+  {
+    "id": "ice",
+    "name": "ICE",
+    "category": "telecom",
+    "default_price": 349,
+    "default_cadence": "monthly",
+    "icon_name": "antenna.radiowaves.left.and.right",
+    "color_hex": "#00B2A9",
+    "manage_url": "https://www.ice.no/minside"
+  },
+  {
+    "id": "one-call",
+    "name": "One Call",
+    "category": "telecom",
+    "default_price": 399,
+    "default_cadence": "monthly",
+    "icon_name": "antenna.radiowaves.left.and.right",
+    "color_hex": "#E4003A",
+    "manage_url": "https://www.onecall.no/minside"
+  },
+  {
+    "id": "fjordkraft",
+    "name": "Fjordkraft",
+    "category": "telecom",
+    "default_price": 0,
+    "default_cadence": "monthly",
+    "icon_name": "bolt",
+    "color_hex": "#00A651",
+    "manage_url": "https://www.fjordkraft.no/minside"
+  },
+  {
+    "id": "tibber",
+    "name": "Tibber",
+    "category": "telecom",
+    "default_price": 49,
+    "default_cadence": "monthly",
+    "icon_name": "bolt",
+    "color_hex": "#23B8CC",
+    "manage_url": "https://app.tibber.com"
+  },
+  {
+    "id": "oda",
+    "name": "Oda",
+    "category": "food",
+    "default_price": 0,
+    "default_cadence": "monthly",
+    "icon_name": "fork.knife",
+    "color_hex": "#FF6600",
+    "manage_url": "https://oda.com/no/account"
+  },
+  {
+    "id": "adams-matkasse",
+    "name": "Adams Matkasse",
+    "category": "food",
+    "default_price": 699,
+    "default_cadence": "weekly",
+    "icon_name": "fork.knife",
+    "color_hex": "#2E7D32",
+    "manage_url": "https://www.adamsmatkasse.no/account"
+  },
+  {
+    "id": "godtlevert",
+    "name": "Godtlevert",
+    "category": "food",
+    "default_price": 649,
+    "default_cadence": "weekly",
+    "icon_name": "fork.knife",
+    "color_hex": "#FF9800",
+    "manage_url": "https://www.godtlevert.no/account"
+  },
+  {
+    "id": "ruter",
+    "name": "Ruter",
+    "category": "transport",
+    "default_price": 814,
+    "default_cadence": "monthly",
+    "icon_name": "bus",
+    "color_hex": "#E60000",
+    "manage_url": "https://ruter.no/minside"
+  },
+  {
+    "id": "skyss",
+    "name": "Skyss",
+    "category": "transport",
+    "default_price": 750,
+    "default_cadence": "monthly",
+    "icon_name": "bus",
+    "color_hex": "#009CDE",
+    "manage_url": "https://www.skyss.no"
+  },
+  {
+    "id": "atb",
+    "name": "AtB",
+    "category": "transport",
+    "default_price": 750,
+    "default_cadence": "monthly",
+    "icon_name": "bus",
+    "color_hex": "#76B82A",
+    "manage_url": "https://www.atb.no"
+  },
+  {
+    "id": "vy",
+    "name": "Vy",
+    "category": "transport",
+    "default_price": 0,
+    "default_cadence": "monthly",
+    "icon_name": "tram",
+    "color_hex": "#2D8C3C",
+    "manage_url": "https://www.vy.no/minside"
+  },
+  {
+    "id": "gjensidige",
+    "name": "Gjensidige",
+    "category": "insurance",
+    "default_price": 500,
+    "default_cadence": "monthly",
+    "icon_name": "shield.checkered",
+    "color_hex": "#003DA5",
+    "manage_url": "https://www.gjensidige.no/minside"
+  },
+  {
+    "id": "if-forsikring",
+    "name": "If",
+    "category": "insurance",
+    "default_price": 500,
+    "default_cadence": "monthly",
+    "icon_name": "shield.checkered",
+    "color_hex": "#0054A6",
+    "manage_url": "https://www.if.no/minside"
+  },
+  {
+    "id": "storebrand",
+    "name": "Storebrand",
+    "category": "insurance",
+    "default_price": 500,
+    "default_cadence": "monthly",
+    "icon_name": "shield.checkered",
+    "color_hex": "#003B70",
+    "manage_url": "https://www.storebrand.no/minside"
+  },
+  {
+    "id": "fremtind",
+    "name": "Fremtind",
+    "category": "insurance",
+    "default_price": 500,
+    "default_cadence": "monthly",
+    "icon_name": "shield.checkered",
+    "color_hex": "#005A9C",
+    "manage_url": "https://www.fremtind.no"
+  },
+  {
+    "id": "tryg",
+    "name": "Tryg",
+    "category": "insurance",
+    "default_price": 500,
+    "default_cadence": "monthly",
+    "icon_name": "shield.checkered",
+    "color_hex": "#003366",
+    "manage_url": "https://www.tryg.no/minside"
+  },
+  {
+    "id": "amazon-prime",
+    "name": "Amazon Prime",
+    "category": "shopping",
+    "default_price": 69,
+    "default_cadence": "monthly",
+    "icon_name": "bag",
+    "color_hex": "#FF9900",
+    "manage_url": "https://www.amazon.com/account"
+  },
+  {
+    "id": "zalando-plus",
+    "name": "Zalando Plus",
+    "category": "shopping",
+    "default_price": 49,
+    "default_cadence": "monthly",
+    "icon_name": "bag",
+    "color_hex": "#FF6900",
+    "manage_url": "https://www.zalando.no/myaccount"
+  },
+  {
+    "id": "kry",
+    "name": "Kry",
+    "category": "health",
+    "default_price": 0,
+    "default_cadence": "monthly",
+    "icon_name": "heart",
+    "color_hex": "#1A73E8",
+    "manage_url": "https://www.kry.no"
+  },
+  {
+    "id": "colosseum",
+    "name": "Colosseum Tannlege",
+    "category": "health",
+    "default_price": 199,
+    "default_cadence": "monthly",
+    "icon_name": "heart",
+    "color_hex": "#00838F",
+    "manage_url": "https://www.colosseum.no"
+  }
+]
